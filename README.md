@@ -1,0 +1,1 @@
+# mytalents-linkedin-visuels
